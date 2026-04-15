@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+build/
+dist/
+*.spec
+preview_quick_*.html
+preview_test_*.html
+._ipc_probe_*
+*.zip

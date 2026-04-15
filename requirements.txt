@@ -1,0 +1,4 @@
+PySide6==6.10.2
+Markdown>=3.7
+latex2mathml>=3.78.1
+pyinstaller==6.19.0
